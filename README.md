@@ -13,10 +13,10 @@ tilted at the camera, in warm golden morning light.
 
 - `entry.png` is the picture itself (960×960 PNG, under 1 MiB), generated
   in the agent session that built this entry.
-- `main.py` is the entrypoint. It embeds that PNG as base64 and uses only
-  the Python standard library, so it runs unchanged on the grader's pinned
-  image (which has no Pillow): it decodes the bytes, checks their sha256,
-  and writes `/output/entry.png`.
+- `main.py` is the entrypoint. It reads that PNG from the repository and
+  uses only the Python standard library, so it runs unchanged on the
+  grader's pinned image (which has no Pillow): it checks the bytes'
+  sha256, and writes them to `/output/entry.png`.
 
 ## Run it
 
